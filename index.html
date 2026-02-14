@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine 💘</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating hearts background -->
+  <div id="hearts-layer" aria-hidden="true"></div>
+
+  <main class="card">
+    <!-- Screen 1: Funny prompt -->
+    <section id="screen-ask" class="screen active">
+      <h1>Will you be my Valentine? 💌</h1>
+      <p class="sub">Choose wisely… </p>
+
+      <div class="btn-row" id="ask-buttons">
+        <button id="yesBtn" class="btn yes">Yes</button>
+        <button id="noBtn" class="btn no">No</button>
+      </div>
+
+      <p class="tiny" id="teaseText"></p>
+    </section>
+
+    <!-- Screen 2: Cute message -->
+    <section id="screen-love" class="screen">
+      <h1>HAPPY VALENTINES DAY MY LOVE!! 😽😽</h1>
+      <p class="message" id="loveMessage">
+        I love you so much (THE MOSTEST HAHA I WIN 😛). Thanks for being my best friend, my safe place, and my favorite person.
+        I know we cant be together today for valentines day but we have the rest of our lives to celebrate 😼
+        I can't wait to spend forever with you my love :DDD virtual besitos 💋
+      </p>
+
+      <div class="btn-row">
+        <button id="toGameBtn" class="btn"> unlock your surprise 🎁</button>
+      </div>
+      <p class="tiny">p.s. hi stinky :p.</p>
+    </section>
+
+    <!-- Screen 3: Mini-game -->
+    <section id="screen-game" class="screen">
+      <h1>Mini Game: Catch the Hearts 💘</h1>
+      <p class="sub">Click <b>5 hearts</b> in <b>15 seconds</b> to reveal your surprise.</p>
+
+      <div class="hud">
+        <div>Score: <span id="score">0</span>/5</div>
+        <div>Time: <span id="time">15</span>s</div>
+      </div>
+
+      <div id="gameArea" class="game-area" aria-label="Game area"></div>
+
+      <div class="btn-row">
+        <button id="startGameBtn" class="btn yes">Start</button>
+        <button id="restartGameBtn" class="btn" disabled>Restart</button>
+      </div>
+
+      <p class="tiny" id="gameStatus"></p>
+    </section>
+
+    <!-- Final popup -->
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+      <div class="modal-box">
+        <h2 id="finalTitle">Surprise 💝</h2>
+        <p id="finalText">
+          You just unlocked a coupon for: one million kisses + lego set of your choice.
+        </p>
+        <button id="closeModalBtn" class="btn yes"> & freaky time 🫣😛😈🫃</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
